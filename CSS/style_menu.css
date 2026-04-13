@@ -1,0 +1,42 @@
+header{
+    display: flex;
+    align-items: center;
+}
+.admin{
+    background-color: #0F5199;
+    display: flex;
+    flex-direction: row;
+}
+.menu{
+    display: flex;
+    justify-items: center;
+    align-items: center;
+}
+.btn{
+    font-size: 30px;
+    text-decoration: none;
+    color:whitesmoke;
+    gap: 10px;
+    margin-left: 30px;
+   
+}
+
+.btn:hover{
+    border: solid color(whitesmoke);
+    border: solid;
+    font-style: italic;
+    border-radius: 10px;
+}
+.red{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    width: 250px;
+    height: 50px;
+    background-color: rgb(172, 3, 3);
+    color: whitesmoke;
+}
+.deco{
+    margin-left: 300px;
+}

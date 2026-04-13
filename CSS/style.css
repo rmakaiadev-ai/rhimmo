@@ -1,0 +1,47 @@
+html,body{
+    margin: 0;
+    padding: 0;
+}
+.main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.logo{
+    width: 50%;
+}
+
+span{
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: none;
+    margin-bottom: 10px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #0F5199;
+    width: 50%;
+}
+
+.ident{
+    width: 200px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.mdp{
+    width: 200px;
+    height: 50px;
+    margin-bottom: 10px;
+}
+
+.bouton{
+    width: 200px;
+    height: 50px;
+}

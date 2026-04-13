@@ -1,0 +1,46 @@
+table{
+    width: 100%;
+    border: solid,1px,black ;
+    
+}
+
+/* Ou, pour les lignes impaires */
+table tr:nth-child(odd) {
+  background-color: rgb(177, 175, 175)
+}
+
+th,td{
+    height: 60px;
+    font-size: 20px;
+}
+th{
+    background-color: #0F5199;
+    color: whitesmoke;
+    
+}
+td{
+    border: solid,1px, darkslateblue;
+    border-bottom: transparent;
+    border-left: transparent;
+   
+}
+.bton{
+    width: 100px;
+    height: 40px;
+    border: none;
+    background-color: green;
+    color: whitesmoke;
+    text-decoration: none;
+    text-align: center; 
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+    display: inline-block;
+    line-height: 40px;
+    font-size: 15px;
+}
+a{
+    text-decoration: none;
+    color:black;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}

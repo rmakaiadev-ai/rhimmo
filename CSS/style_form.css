@@ -1,0 +1,77 @@
+html,body{
+    margin: 0;
+    padding: 0;
+}
+.ajouter{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 350px;
+    margin-top: 100px;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.zone1{
+    display: flex;
+    flex-wrap: wrap;
+     gap: 20px;
+}
+
+.zone2{
+    display: flex;
+    flex-wrap: wrap;
+     gap: 20px;
+}
+
+.zone3{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.in-put1{
+    width: 300px;
+    height: 40px;
+    border: solid gray 1px;
+}
+
+.in-put2{
+    height: 40px;
+    border: solid gray 1px;
+}
+.in-put3{
+    width: 300px;
+    height: 40px;
+    border: solid gray 1px;
+}
+
+.in-put4{
+    height: 40px;
+    border: solid gray 1px;
+}
+.bouton,
+.bton{
+    width: 100px;
+    height: 40px;
+    border: none;
+    background-color: #0F5199;
+    color: whitesmoke;
+    text-decoration: none;
+    text-align: center; 
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    border-radius: 4px;
+    display: inline-block;
+    line-height: 40px;
+    font-size: 15px;
+}
+.bton.rouge {
+    background-color: rgb(184, 3, 3);
+}
+
+

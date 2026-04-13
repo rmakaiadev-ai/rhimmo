@@ -1,0 +1,21 @@
+html,body{
+    margin: 0;
+    padding: 0;
+}
+.dash{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;    
+    align-items: center;
+}
+.btna{
+    text-decoration: none;
+    border: solid;
+    width: 300px;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: whitesmoke;
+    background-color: #0F5199;
+}
